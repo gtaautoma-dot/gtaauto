@@ -319,6 +319,18 @@ ol.steps li strong{color:var(--white);font-weight:600;}
 @media(max-width:768px){.info-grid,.related-grid{grid-template-columns:1fr;}.page-hero{padding:50px 20px 60px;}.page-section,#services,.cta-band{padding:50px 20px;}ol.steps li{padding:16px 16px 16px 62px;}}
 
 </style>
+<style id="case-css">
+.case-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:24px 0 8px;}
+.case-step{background:var(--black3);border:1px solid #2a2a2a;border-radius:3px;overflow:hidden;display:flex;flex-direction:column;}
+.case-step figure{margin:0;aspect-ratio:4/5;background:#000;}
+.case-step figure img{display:block;width:100%;height:100%;object-fit:contain;}
+.case-label{font-family:var(--font-cond);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--accent);padding:16px 18px 0;}
+.case-step h3{font-family:var(--font-cond);font-size:18px;color:var(--white);letter-spacing:.5px;padding:4px 18px 0;}
+.case-step p{padding:8px 18px 18px;font-size:14.5px;color:var(--grey-light);line-height:1.7;font-weight:300;}
+.case-note{font-size:13.5px;color:var(--grey);line-height:1.7;font-weight:300;margin-top:14px;}
+.related-grid.four{grid-template-columns:repeat(2,1fr);}
+@media(max-width:768px){.case-steps{grid-template-columns:1fr;}.related-grid.four{grid-template-columns:1fr;}}
+</style>
 </head>
 <body>
 
@@ -439,6 +451,37 @@ ol.steps li strong{color:var(--white);font-weight:600;}
   </div>
 </section>
 
+<section class="page-section" id="etude-de-cas" style="border-top:1px solid #2a2a2a;">
+  <div class="page-inner">
+    <div class="section-label">Étude de cas réelle</div>
+    <h2 class="section-title">Réparation &amp; déblocage batterie 48V Mild Hybrid sur Audi à Marrakech</h2>
+    <div class="prose">
+      <p>Voici une intervention réalisée dans notre atelier de Mhamid sur une <strong>Audi équipée d'un système Mild Hybrid 48V</strong>. Le véhicule n'était plus en mesure de redémarrer : le combiné d'instruments affichait un défaut du réseau de bord. Après ouverture de la batterie, contrôle et équilibrage des cellules lithium, la voiture a retrouvé son fonctionnement normal.</p>
+    </div>
+    <div class="case-steps">
+      <div class="case-step">
+        <figure><img src="reparation-batterie-48v-audi-avant.webp" width="900" height="1200" loading="lazy" alt="Combiné d'instruments d'une Audi affichant « Réseau de bord : dysfonctionnement ! Redémarrage impossible. Rendez-vous à l'atelier » avant la réparation de la batterie 48V à Marrakech"></figure>
+        <div class="case-label">Avant</div>
+        <h3>Message au combiné d'instruments</h3>
+        <p>Le tableau de bord affichait « Réseau de bord : dysfonctionnement ! Redémarrage impossible. Rendez-vous à l'atelier », avec le voyant de batterie et le voyant moteur allumés.</p>
+      </div>
+      <div class="case-step">
+        <figure><img src="batterie-lithium-48v-cellules-marrakech.webp" width="1200" height="890" loading="lazy" alt="Batterie lithium 48V Mild Hybrid d'une Audi ouverte en atelier, cellules et connexions visibles, GTA Auto Marrakech"></figure>
+        <div class="case-label">Atelier</div>
+        <h3>Ouverture et équilibrage de la batterie lithium 48V</h3>
+        <p>Le boîtier de la batterie a été ouvert pour contrôler les cellules lithium et leurs connexions, puis les cellules ont été équilibrées avant la remise en service du système.</p>
+      </div>
+      <div class="case-step">
+        <figure><img src="reparation-batterie-48v-audi-apres.webp" width="1200" height="900" loading="lazy" alt="Combiné d'instruments d'une Audi affichant « Propulsion activée » et READY après la réparation de la batterie 48V à Marrakech"></figure>
+        <div class="case-label">Après</div>
+        <h3>Propulsion activée – READY</h3>
+        <p>Après l'intervention, le combiné affiche « Propulsion activée. Veuillez couper le contact » et l'indication READY : le véhicule est de nouveau prêt à rouler.</p>
+      </div>
+    </div>
+    <p class="case-note">Chaque véhicule est différent : un message 48V peut venir de la batterie, de son calculateur (BMS), de l'alternateur-démarreur ou du câblage. C'est le diagnostic qui détermine l'intervention nécessaire, et un déblocage ou une réparation n'est pas possible dans tous les cas.</p>
+  </div>
+</section>
+
 <section class="page-section alt" id="faq">
   <div class="page-inner">
     <div class="section-label">FAQ</div>
@@ -506,7 +549,7 @@ ol.steps li strong{color:var(--white);font-weight:600;}
         <a class="footer-social-link" data-social="tiktok" href="https://www.tiktok.com/@gtaauto.ma" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a>
       </div>
     </div>
-    <div class="footer-col"><h4>Services</h4><ul><li><a href="/diagnostic-auto-marrakech">Diagnostic Auto Multimarque</a></li><li><a href="/programmation-moteur-marrakech">Programmation Moteur &amp; Stage 1</a></li><li><a href="/reparation-boite-dsg-marrakech">Réparation Boîte DSG &amp; Mécatronique</a></li><li><a href="/dpf-egr-adblue-marrakech">FAP / DPF, Vanne EGR &amp; AdBlue</a></li><li><a href="/installation-carplay-gps-marrakech">Installation CarPlay, Écran Android &amp; GPS</a></li><li><a href="/vidange-entretien-marrakech">Vidange &amp; Entretien (Moteur et Boîte Automatique)</a></li><li><a href="/reparation-batterie-48v-marrakech">Réparation Batterie 48V Mild Hybrid</a></li><li><a href="/codes-defaut-dsg-marrakech">Codes Défaut &amp; Pièces Boîte Auto</a></li></ul></div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="/programmation-cle-voiture-marrakech">Programmation Clés &amp; Anti-démarrage</a></li><li><a href="/garage-mecanique-marrakech">Garage Mécanique &amp; Entretien</a></li><li><a href="/diagnostic-auto-marrakech">Diagnostic Auto Multimarque</a></li><li><a href="/programmation-moteur-marrakech">Programmation Moteur &amp; Stage 1</a></li><li><a href="/reparation-boite-dsg-marrakech">Réparation Boîte DSG &amp; Mécatronique</a></li><li><a href="/dpf-egr-adblue-marrakech">FAP / DPF, Vanne EGR &amp; AdBlue</a></li><li><a href="/installation-carplay-gps-marrakech">Installation CarPlay, Écran Android &amp; GPS</a></li><li><a href="/vidange-entretien-marrakech">Vidange &amp; Entretien (Moteur et Boîte Automatique)</a></li><li><a href="/reparation-batterie-48v-marrakech">Réparation Batterie 48V Mild Hybrid</a></li><li><a href="/codes-defaut-dsg-marrakech">Codes Défaut &amp; Pièces Boîte Auto</a></li></ul></div>
     <div class="footer-col"><h4>Entreprise</h4><ul><li><a href="#find-us">Nous trouver</a></li><li><a data-maps-link="" href="https://www.google.com/maps?cid=13707421651428852687" target="_blank" rel="noopener">Avis</a></li><li><a href="/#shop">Pièces &amp; Accessoires</a></li><li><a href="/#why">À propos</a></li></ul></div>
     <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+212661963823">+212661 96 38 23</a></li><li><a href="mailto:gtaautoma@gmail.com">gtaautoma@gmail.com</a></li><li><a href="#find-us">Ibn Sina 140 Mhamid, Marrakech, Maroc</a></li><li><a href="#">Lun–Sam 9h–20h30</a></li></ul></div>
   </div>
@@ -522,4 +565,18 @@ function closeNav(){document.getElementById('nav-links').classList.remove('open'
 function scrollToSection(id){const el=document.getElementById(id);if(el){el.scrollIntoView({behavior:'smooth'});closeNav();}}
 document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){const href=this.getAttribute('href');const t=href.slice(1);if(t&&document.getElementById(t)){e.preventDefault();scrollToSection(t);}});});
 </script>
+<style id="mobile-cta-css">
+#mobile-cta-bar{display:none;}
+@media(max-width:768px){
+#mobile-cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0d0d0d;border-top:2px solid #b8860b;box-shadow:0 -4px 16px rgba(0,0,0,.5);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:10px;}
+#mobile-cta-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 8px;border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-decoration:none;color:#000;}
+#mobile-cta-bar .cta-call{background:#d4a017;}
+#mobile-cta-bar .cta-wa{background:#25D366;}
+body{padding-bottom:72px;}
+}
+</style>
+<div id="mobile-cta-bar" role="complementary" aria-label="Contacter GTA Auto">
+  <a class="cta-call" href="tel:+212661963823" aria-label="Appeler l'atelier GTA Auto"><i class="fa fa-phone"></i> Appeler</a>
+  <a class="cta-wa" href="https://wa.me/212663185772" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp à GTA Auto"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+</div>
 </body></html>

@@ -93,6 +93,22 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
+            "name": "Programmation de Clés & Anti-démarrage",
+            "url": "https://gtaauto.ma/programmation-cle-voiture-marrakech"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Garage Mécanique & Entretien Voitures Européennes",
+            "url": "https://gtaauto.ma/garage-mecanique-marrakech"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
             "name": "Diagnostic Auto Multimarque",
             "url": "https://gtaauto.ma/diagnostic-auto-marrakech"
           }
@@ -170,6 +186,52 @@
       "about": {
         "@id": "https://gtaauto.ma/#autorepair"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://gtaauto.ma/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Où se trouve le garage GTA Auto à Marrakech ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GTA Auto est situé à Ibn Sina 140, Mhamid, à Marrakech. L'atelier est ouvert du lundi au samedi, de 09h00 à 20h30. Vous pouvez nous joindre par téléphone au +212 661 96 38 23 ou par WhatsApp au +212 663 18 57 72."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles marques de voitures prenez-vous en charge ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nous travaillons sur les voitures européennes : Volkswagen, Audi, Mercedes, BMW, Porsche, Seat et Skoda. Pour un autre modèle, envoyez-nous la marque, le modèle et l'année afin de confirmer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels services proposez-vous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Diagnostic auto multimarque, mécanique générale et entretien, programmation de clés et anti-démarrage, vidange moteur et boîte automatique, réparation de boîte DSG et mécatronique, programmation moteur, FAP / EGR / AdBlue, batterie 48V mild hybrid et installation CarPlay / écran Android / GPS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment prendre rendez-vous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Écrivez-nous sur WhatsApp au +212 663 18 57 72, appelez l'atelier au +212 661 96 38 23 ou utilisez le formulaire de réservation en ligne. Indiquez la marque, le modèle, l'année, le kilométrage et le problème rencontré pour que nous puissions vous répondre précisément."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les réparations sont-elles garanties ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Nos réparations sont couvertes par une garantie de 12 mois, pièces et main-d'œuvre, comme indiqué dans la section « Pourquoi nous choisir »."
+          }
+        }
+      ]
     }
   ]
 }
@@ -263,6 +325,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:18px;top:50%;trans
 ol.steps li strong{color:var(--white);font-weight:600;}
 .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 10px;}
 .why-point-text h3{font-family:var(--font-cond);font-size:16px;color:var(--white);letter-spacing:.5px;margin-bottom:5px;}
+#faq{padding:80px 40px;background:var(--black2);}#faq .faq-inner{max-width:900px;margin:0 auto;}@media(max-width:768px){#faq{padding:60px 20px;}}
 .faq details{background:var(--black3);border:1px solid #2a2a2a;border-radius:3px;margin-bottom:12px;transition:border-color .2s;}
 .faq details[open],.faq details:hover{border-color:var(--accent);}
 .faq summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font-family:var(--font-cond);font-size:17px;color:var(--white);letter-spacing:.5px;font-weight:600;position:relative;}
@@ -374,7 +437,8 @@ ol.steps li strong{color:var(--white);font-weight:600;}
     <a class="service-card" href="/installation-carplay-gps-marrakech"><div class="why-icon"><i class="fa fa-satellite-dish"></i></div><h3>Installation CarPlay, Écran Android &amp; GPS</h3><p>Installation d'écrans Android, activation Apple CarPlay / Android Auto et GPS d'origine sur votre voiture européenne.</p><span class="more">En savoir plus →</span></a>
     <a class="service-card" href="/vidange-entretien-marrakech"><div class="why-icon"><i class="fa fa-oil-can"></i></div><h3>Vidange &amp; Entretien (Moteur et Boîte Automatique)</h3><p>Vidange moteur avec huile homologuée constructeur et filtres d'origine, et vidange de boîte automatique DSG, S tronic, 7G-Tronic et ZF 8HP.</p><span class="more">En savoir plus →</span></a>
     <a class="service-card" href="/reparation-batterie-48v-marrakech"><div class="why-icon"><i class="fa fa-car-battery"></i></div><h3>Réparation &amp; Adaptation Batterie 48V Mild Hybrid</h3><p>Diagnostic du système Mild Hybrid, déblocage du BMS 48V, réparation de carte et équilibrage des cellules, adaptation et codage en ligne : Mercedes EQ Boost, Audi MHEV, VW eTSI, BMW.</p><span class="more">En savoir plus →</span></a>
-    <a class="service-card" href="#" onclick="openBooking();return false;"><div class="why-icon"><i class="fa fa-wrench"></i></div><h3>Réparation &amp; Entretien Voitures Européennes</h3><p>Réparation mécanique, entretien et révision de votre Volkswagen, Audi, Mercedes, BMW, Porsche, Seat ou Skoda à Marrakech.</p><span class="more">Prendre rendez-vous →</span></a>
+    <a class="service-card" href="/programmation-cle-voiture-marrakech"><div class="why-icon"><i class="fa fa-key"></i></div><h3>Programmation Clés &amp; Anti-démarrage (Luxe &amp; Européennes)</h3><p>Ajout de double clé d'origine, clé perdue (All Keys Lost) et réparation anti-démarrage IMMO, ELV, EZS, BCM sur Lamborghini, Porsche, Mercedes-Benz, Audi, VW, BMW et Land Rover.</p><span class="more">En savoir plus →</span></a>
+    <a class="service-card" href="/garage-mecanique-marrakech"><div class="why-icon"><i class="fa fa-wrench"></i></div><h3>Garage Mécanique &amp; Entretien Voitures Européennes</h3><p>Mécanique générale, réparation, entretien et révision de votre Volkswagen, Audi, Mercedes, BMW, Porsche, Seat ou Skoda à Marrakech.</p><span class="more">En savoir plus →</span></a>
   </div>
 </section>
 
@@ -553,6 +617,20 @@ ol.steps li strong{color:var(--white);font-weight:600;}
   </div>
 </section>
 
+<section id="faq">
+  <div class="faq-inner">
+    <div class="section-label">FAQ</div>
+    <h2 class="section-title">Questions Fréquentes</h2>
+    <div class="faq">
+      <details><summary>Où se trouve le garage GTA Auto à Marrakech ?</summary><p>GTA Auto est situé à Ibn Sina 140, Mhamid, à Marrakech. L'atelier est ouvert du lundi au samedi, de 09h00 à 20h30. Vous pouvez nous joindre par téléphone au +212 661 96 38 23 ou par WhatsApp au +212 663 18 57 72.</p></details>
+      <details><summary>Quelles marques de voitures prenez-vous en charge ?</summary><p>Nous travaillons sur les voitures européennes : Volkswagen, Audi, Mercedes, BMW, Porsche, Seat et Skoda. Pour un autre modèle, envoyez-nous la marque, le modèle et l'année afin de confirmer.</p></details>
+      <details><summary>Quels services proposez-vous ?</summary><p>Diagnostic auto multimarque, mécanique générale et entretien, programmation de clés et anti-démarrage, vidange moteur et boîte automatique, réparation de boîte DSG et mécatronique, programmation moteur, FAP / EGR / AdBlue, batterie 48V mild hybrid et installation CarPlay / écran Android / GPS.</p></details>
+      <details><summary>Comment prendre rendez-vous ?</summary><p>Écrivez-nous sur WhatsApp au +212 663 18 57 72, appelez l'atelier au +212 661 96 38 23 ou utilisez le formulaire de réservation en ligne. Indiquez la marque, le modèle, l'année, le kilométrage et le problème rencontré pour que nous puissions vous répondre précisément.</p></details>
+      <details><summary>Les réparations sont-elles garanties ?</summary><p>Oui. Nos réparations sont couvertes par une garantie de 12 mois, pièces et main-d'œuvre, comme indiqué dans la section « Pourquoi nous choisir ».</p></details>
+    </div>
+  </div>
+</section>
+
 <section id="find-us">
   <div class="findus-inner">
     <div>
@@ -584,7 +662,7 @@ ol.steps li strong{color:var(--white);font-weight:600;}
         <a class="footer-social-link" data-social="tiktok" href="https://www.tiktok.com/@gtaauto.ma" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a>
       </div>
     </div>
-    <div class="footer-col"><h4>Services</h4><ul><li><a href="/diagnostic-auto-marrakech">Diagnostic Auto Multimarque</a></li><li><a href="/programmation-moteur-marrakech">Programmation Moteur &amp; Stage 1</a></li><li><a href="/reparation-boite-dsg-marrakech">Réparation Boîte DSG &amp; Mécatronique</a></li><li><a href="/dpf-egr-adblue-marrakech">FAP / DPF, Vanne EGR &amp; AdBlue</a></li><li><a href="/installation-carplay-gps-marrakech">Installation CarPlay, Écran Android &amp; GPS</a></li><li><a href="/vidange-entretien-marrakech">Vidange &amp; Entretien (Moteur et Boîte Automatique)</a></li><li><a href="/reparation-batterie-48v-marrakech">Réparation Batterie 48V Mild Hybrid</a></li><li><a href="/codes-defaut-dsg-marrakech">Codes Défaut &amp; Pièces Boîte Auto</a></li></ul></div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="/programmation-cle-voiture-marrakech">Programmation Clés &amp; Anti-démarrage</a></li><li><a href="/garage-mecanique-marrakech">Garage Mécanique &amp; Entretien</a></li><li><a href="/diagnostic-auto-marrakech">Diagnostic Auto Multimarque</a></li><li><a href="/programmation-moteur-marrakech">Programmation Moteur &amp; Stage 1</a></li><li><a href="/reparation-boite-dsg-marrakech">Réparation Boîte DSG &amp; Mécatronique</a></li><li><a href="/dpf-egr-adblue-marrakech">FAP / DPF, Vanne EGR &amp; AdBlue</a></li><li><a href="/installation-carplay-gps-marrakech">Installation CarPlay, Écran Android &amp; GPS</a></li><li><a href="/vidange-entretien-marrakech">Vidange &amp; Entretien (Moteur et Boîte Automatique)</a></li><li><a href="/reparation-batterie-48v-marrakech">Réparation Batterie 48V Mild Hybrid</a></li><li><a href="/codes-defaut-dsg-marrakech">Codes Défaut &amp; Pièces Boîte Auto</a></li></ul></div>
     <div class="footer-col"><h4>Entreprise</h4><ul><li><a href="#find-us">Nous trouver</a></li><li><a data-maps-link="" href="https://www.google.com/maps?cid=13707421651428852687" target="_blank" rel="noopener">Avis</a></li><li><a href="#shop">Pièces &amp; Accessoires</a></li><li><a href="#why">À propos</a></li></ul></div>
     <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+212661963823">+212661 96 38 23</a></li><li><a href="mailto:gtaautoma@gmail.com">gtaautoma@gmail.com</a></li><li><a href="#find-us">Ibn Sina 140 Mhamid, Marrakech, Maroc</a></li><li><a href="#">Lun–Sam 9h–20h30</a></li></ul></div>
   </div>
@@ -662,4 +740,18 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click'
 
 
 
+<style id="mobile-cta-css">
+#mobile-cta-bar{display:none;}
+@media(max-width:768px){
+#mobile-cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0d0d0d;border-top:2px solid #b8860b;box-shadow:0 -4px 16px rgba(0,0,0,.5);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:10px;}
+#mobile-cta-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 8px;border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-decoration:none;color:#000;}
+#mobile-cta-bar .cta-call{background:#d4a017;}
+#mobile-cta-bar .cta-wa{background:#25D366;}
+body{padding-bottom:72px;}
+}
+</style>
+<div id="mobile-cta-bar" role="complementary" aria-label="Contacter GTA Auto">
+  <a class="cta-call" href="tel:+212661963823" aria-label="Appeler l'atelier GTA Auto"><i class="fa fa-phone"></i> Appeler</a>
+  <a class="cta-wa" href="https://wa.me/212663185772" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp à GTA Auto"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+</div>
 </body></html>

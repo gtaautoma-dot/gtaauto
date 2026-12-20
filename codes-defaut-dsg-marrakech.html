@@ -388,7 +388,7 @@ code{font-family:var(--font-cond);font-size:1.08em;font-weight:700;color:var(--a
         <a class="footer-social-link" data-social="tiktok" href="https://www.tiktok.com/@gtaauto.ma" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a>
       </div>
     </div>
-    <div class="footer-col"><h4>Services</h4><ul><li><a href="/diagnostic-auto-marrakech">Diagnostic Auto Multimarque</a></li><li><a href="/programmation-moteur-marrakech">Programmation Moteur &amp; Stage 1</a></li><li><a href="/reparation-boite-dsg-marrakech">Réparation Boîte DSG &amp; Mécatronique</a></li><li><a href="/dpf-egr-adblue-marrakech">FAP / DPF, Vanne EGR &amp; AdBlue</a></li><li><a href="/installation-carplay-gps-marrakech">Installation CarPlay, Écran Android &amp; GPS</a></li><li><a href="/vidange-entretien-marrakech">Vidange &amp; Entretien (Moteur et Boîte Automatique)</a></li><li><a href="/reparation-batterie-48v-marrakech">Réparation Batterie 48V Mild Hybrid</a></li><li><a href="/codes-defaut-dsg-marrakech">Codes Défaut &amp; Pièces Boîte Auto</a></li></ul></div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="/programmation-cle-voiture-marrakech">Programmation Clés &amp; Anti-démarrage</a></li><li><a href="/garage-mecanique-marrakech">Garage Mécanique &amp; Entretien</a></li><li><a href="/diagnostic-auto-marrakech">Diagnostic Auto Multimarque</a></li><li><a href="/programmation-moteur-marrakech">Programmation Moteur &amp; Stage 1</a></li><li><a href="/reparation-boite-dsg-marrakech">Réparation Boîte DSG &amp; Mécatronique</a></li><li><a href="/dpf-egr-adblue-marrakech">FAP / DPF, Vanne EGR &amp; AdBlue</a></li><li><a href="/installation-carplay-gps-marrakech">Installation CarPlay, Écran Android &amp; GPS</a></li><li><a href="/vidange-entretien-marrakech">Vidange &amp; Entretien (Moteur et Boîte Automatique)</a></li><li><a href="/reparation-batterie-48v-marrakech">Réparation Batterie 48V Mild Hybrid</a></li><li><a href="/codes-defaut-dsg-marrakech">Codes Défaut &amp; Pièces Boîte Auto</a></li></ul></div>
     <div class="footer-col"><h4>Entreprise</h4><ul><li><a href="#find-us">Nous trouver</a></li><li><a data-maps-link="" href="https://www.google.com/maps?cid=13707421651428852687" target="_blank" rel="noopener">Avis</a></li><li><a href="/#shop">Pièces &amp; Accessoires</a></li><li><a href="/#why">À propos</a></li></ul></div>
     <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+212661963823">+212661 96 38 23</a></li><li><a href="mailto:gtaautoma@gmail.com">gtaautoma@gmail.com</a></li><li><a href="#find-us">Ibn Sina 140 Mhamid, Marrakech, Maroc</a></li><li><a href="#">Lun–Sam 9h–20h30</a></li></ul></div>
   </div>
@@ -466,4 +466,18 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click'
 
 
 
+<style id="mobile-cta-css">
+#mobile-cta-bar{display:none;}
+@media(max-width:768px){
+#mobile-cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0d0d0d;border-top:2px solid #b8860b;box-shadow:0 -4px 16px rgba(0,0,0,.5);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:10px;}
+#mobile-cta-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 8px;border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-decoration:none;color:#000;}
+#mobile-cta-bar .cta-call{background:#d4a017;}
+#mobile-cta-bar .cta-wa{background:#25D366;}
+body{padding-bottom:72px;}
+}
+</style>
+<div id="mobile-cta-bar" role="complementary" aria-label="Contacter GTA Auto">
+  <a class="cta-call" href="tel:+212661963823" aria-label="Appeler l'atelier GTA Auto"><i class="fa fa-phone"></i> Appeler</a>
+  <a class="cta-wa" href="https://wa.me/212663185772" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp à GTA Auto"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+</div>
 </body></html>
